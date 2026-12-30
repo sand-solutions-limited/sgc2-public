@@ -67,36 +67,33 @@
     "certified": [
       {
         "fedRampCertifiedThirdPartyInformationResource": "F1404304159",
-        "useCase": "DataBank colocation facilities hosting SGC2 infrastructure; physical and environmental (PE) controls are inherited from DataBank."
+        "useCase": "Colocation data center facilities; physical and environmental controls inherited."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "MSO365MT",
+        "useCase": "Corporate email and collaboration."
       },
       {
         "fedRampCertifiedThirdPartyInformationResource": "F1209051525",
-        "useCase": "Microsoft Entra ID (Azure Commercial) for Sand Solutions staff identity and authentication."
+        "useCase": "Staff identity and authentication."
       },
       {
         "fedRampCertifiedThirdPartyInformationResource": "FR1918740338",
-        "useCase": "Sumo Logic log aggregation, retention, and security monitoring for SGC2 audit and event logs."
+        "useCase": "Log aggregation, retention, and security monitoring."
       },
       {
         "fedRampCertifiedThirdPartyInformationResource": "FR2218073444",
-        "useCase": "Lucid GovSuite for SGC2 architecture and data flow diagrams."
+        "useCase": "Architecture and data flow diagrams."
       },
       {
         "fedRampCertifiedThirdPartyInformationResource": "FR2116544598A",
-        "useCase": "Keeper password vault for Sand Solutions administrative credentials and secrets."
+        "useCase": "Password management."
       },
       {
         "fedRampCertifiedThirdPartyInformationResource": "FR2428769635XL",
-        "useCase": "Paramify Cloud for FedRAMP documentation, control management, and the SGC2 Trust Center."
+        "useCase": "FedRAMP documentation, control management and Trust Center."
       }
     ],
-    "nonCertified": [
-      {
-        "name": "Microsoft 365 (Commercial)",
-        "provider": "Microsoft",
-        "useCase": "Sand Solutions corporate email and collaboration.",
-        "website": "https://www.microsoft.com/microsoft-365"
-      }
-    ]
+    "nonCertified": []
   }
 }
