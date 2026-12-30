@@ -70,6 +70,10 @@
         "useCase": "DataBank colocation facilities hosting SGC2 infrastructure; physical and environmental (PE) controls are inherited from DataBank."
       },
       {
+        "fedRampCertifiedThirdPartyInformationResource": "F1209051525",
+        "useCase": "Microsoft Entra ID (Azure Commercial) for Sand Solutions staff identity and authentication."
+      },
+      {
         "fedRampCertifiedThirdPartyInformationResource": "FR1918740338",
         "useCase": "Sumo Logic log aggregation, retention, and security monitoring for SGC2 audit and event logs."
       },
@@ -90,7 +94,7 @@
       {
         "name": "Microsoft 365 (Commercial)",
         "provider": "Microsoft",
-        "useCase": "Sand Solutions corporate email, collaboration, and staff authentication.",
+        "useCase": "Sand Solutions corporate email and collaboration.",
         "website": "https://www.microsoft.com/microsoft-365"
       }
     ]
